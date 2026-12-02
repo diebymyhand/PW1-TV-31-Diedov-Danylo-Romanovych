@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Навчальна схема газової турбіни: компресор, камера згоряння, турбіна і генератор. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="480dp" android:height="222dp"
+    android:viewportWidth="480" android:viewportHeight="222">
+    <path android:fillColor="#24282D" android:pathData="M22,0 H458 Q480,0 480,22 V200 Q480,222 458,222 H22 Q0,222 0,200 V22 Q0,0 22,0 Z"/>
+    <path android:strokeColor="#414A52" android:strokeWidth="1"
+        android:pathData="M22,42 H458 M22,84 H458 M22,126 H458 M22,168 H458 M64,20 V201 M108,20 V201 M152,20 V201 M196,20 V201 M240,20 V201 M284,20 V201 M328,20 V201 M372,20 V201 M416,20 V201"/>
+    <path android:fillColor="#56616D" android:pathData="M71,166 H414 V178 H71 Z M88,143 H117 V166 H88 Z M348,145 H386 V166 H348 Z"/>
+    <path android:fillColor="#647482" android:pathData="M64,69 L180,89 V141 L64,161 Z"/>
+    <path android:fillColor="#ACBBC2" android:pathData="M72,77 L88,80 V150 L72,153 Z M102,83 L118,86 V144 L102,147 Z M134,89 L150,92 V138 L134,141 Z"/>
+    <path android:fillColor="#FFB68D" android:pathData="M171,89 L194,64 H256 L278,89 V141 L256,157 H194 L171,141 Z"/>
+    <path android:fillColor="#A24A23" android:pathData="M205,122 Q205,107 222,88 Q221,105 233,106 Q238,103 241,94 Q257,110 254,125 Q250,139 233,141 Q212,140 205,122 Z"/>
+    <path android:fillColor="#8797A3" android:pathData="M273,88 L344,73 V157 L273,142 Z"/>
+    <path android:fillColor="#B6C2C9" android:pathData="M283,92 L296,89 V141 L283,138 Z M313,85 L326,82 V148 L313,145 Z"/>
+    <path android:fillColor="#394651" android:pathData="M344,86 H411 Q422,86 422,97 V133 Q422,144 411,144 H344 Z"/>
+    <path android:strokeColor="#ADBFCA" android:strokeWidth="3" android:pathData="M356,99 V131 M366,99 V131 M376,99 V131 M386,99 V131 M396,99 V131"/>
+    <path android:strokeColor="#FFB68D" android:strokeWidth="2" android:pathData="M24,114 H55 M46,106 L55,114 L46,122 M217,48 H270 L281,37 H316 M211,48 V62"/>
+</vector>
